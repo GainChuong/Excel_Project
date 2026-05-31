@@ -1,6 +1,6 @@
 # Excel Data Jobs Dynamic Dashboard 📊
 
-Chào mừng bạn đến với dự án **Excel Data Jobs Dynamic Dashboard**! Đây là một dự án phân tích dữ liệu tuyển dụng ngành dữ liệu (Data Jobs) thực tế được xây dựng trực tiếp trên Microsoft Excel, lấy cảm hứng và thực hành từ các khóa học phân tích dữ liệu trực tuyến (như của Luke Barousse).
+Chào mừng bạn đến với dự án **Excel Data Jobs Dynamic Dashboard**! Đây là một dự án phân tích dữ liệu tuyển dụng ngành dữ liệu (Data Jobs) thực tế được xây dựng trực tiếp trên Microsoft Excel, và thực hành từ các khóa học phân tích dữ liệu trực tuyến của Luke Barousse.
 
 Dự án này tập trung vào việc làm sạch dữ liệu, xử lý thống kê nâng cao và xây dựng một **Dashboard tương tác (Interactive Dashboard)** động giúp người dùng khám phá xu hướng tuyển dụng, mức lương và các kỹ năng quan trọng trong ngành công nghiệp dữ liệu.
 
