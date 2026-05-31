@@ -54,4 +54,5 @@ File Excel được tổ chức thành các trang tính (worksheets) chuyên bi�
 
 ---
 
-*Dự án được xây dựng và quản lý bởi **GainChuong**.*
+*Dự án tham khảo và làm lại bởi **Giang Trường**.*
+_Cre: https://www.youtube.com/watch?v=pCJ15nGFgVg&t=16686s_
